@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slider</title>
+</head>
+<style>
+  *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  .main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 100vh;
+    background-color: black;
+  }
+
+  .container {
+    width: 800px;
+    height: 550px;
+    border: 2px solid white;
+    border-radius: 30px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .slides {
+    display: flex;
+    height: 100%;
+    transition: transform 0.8s ease-in-out;
+  }
+
+  .slides img {
+    width: 100%;
+    height: 100%;
+    /* object-fit: cover; */
+    /* flex-shrink: 0; */
+  }
+
+  .leftbtn,
+  .rightbtn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .leftbtn {
+    left: 0;
+  }
+
+  .rightbtn {
+    right: 0;
+  }
+
+  button {
+    background-color: black;
+    color: white;
+    border: none;
+    font-size: 40px;
+    cursor: pointer;
+    border-radius: 50%;
+    padding: 10px 20px;
+  }
+
+  button:hover {
+    background-color: white;
+    color: black;
+  }
+</style>
+
+<body>
+  <div class="main">
+    <div class="container">
+      <div class="slides">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80" alt="">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80" alt="">
+      </div>
+      <div class="leftbtn">
+        <button>
+          < 
+        </button>
+      </div>
+      <div class="rightbtn">
+        <button>
+          >
+        </button>
+      </div>
+    </div>
+
+  </div>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- 
+[
+    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1200&q=80"
+]
+
+; -->
